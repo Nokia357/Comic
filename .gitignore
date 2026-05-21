@@ -1,0 +1,5 @@
+node_modules/
+dist/
+output/classes/
+*.log
+.DS_Store

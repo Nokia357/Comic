@@ -1,0 +1,47 @@
+{
+  "className": "QueryServiceHelper",
+  "packageName": "kd.bos.servicehelper",
+  "description": "查询服务辅助类，提供各种数据查询方法，如按条件查询单据、查询基础资料等。",
+  "methods": [
+    {
+      "name": "query",
+      "returnType": "DynamicObjectCollection",
+      "parameters": [
+        {"name": "entityName", "type": "String", "description": "实体标识"},
+        {"name": "selectFields", "type": "String", "description": "查询字段，逗号分隔"},
+        {"name": "filters", "type": "QFilter[]", "description": "过滤条件"}
+      ],
+      "description": "按条件查询数据"
+    },
+    {
+      "name": "queryOne",
+      "returnType": "DynamicObject",
+      "parameters": [
+        {"name": "entityName", "type": "String", "description": "实体标识"},
+        {"name": "selectFields", "type": "String", "description": "查询字段"},
+        {"name": "filters", "type": "QFilter[]", "description": "过滤条件"}
+      ],
+      "description": "查询单条数据"
+    },
+    {
+      "name": "queryPrimaryKeys",
+      "returnType": "Object[]",
+      "parameters": [
+        {"name": "entityName", "type": "String", "description": "实体标识"},
+        {"name": "filters", "type": "QFilter[]", "description": "过滤条件"},
+        {"name": "orderBy", "type": "String", "description": "排序字段"},
+        {"name": "top", "type": "int", "description": "最大数量"}
+      ],
+      "description": "查询主键集合"
+    },
+    {
+      "name": "queryCount",
+      "returnType": "int",
+      "parameters": [
+        {"name": "entityName", "type": "String", "description": "实体标识"},
+        {"name": "filters", "type": "QFilter[]", "description": "过滤条件"}
+      ],
+      "description": "查询数据条数"
+    }
+  ]
+}

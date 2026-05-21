@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kingdee-cosmic-plugin-generator": {
+      "command": "node",
+      "args": ["d:\\Ai_project\\dist\\index.js"],
+      "env": {},
+      "description": "金蝶Cosmic平台编译型Java插件代码生成服务。支持10种插件类型分析、SDK文档检索、代码生成、编译验证与错误修复。"
+    }
+  }
+}

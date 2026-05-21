@@ -1,0 +1,73 @@
+{
+  "className": "DynamicObject",
+  "packageName": "kd.bos.dataentity.entity",
+  "description": "金蝶Cosmic平台核心数据对象类，所有单据、基础资料的数据都以DynamicObject形式存在。提供动态属性访问能力。",
+  "methods": [
+    {
+      "name": "get",
+      "returnType": "Object",
+      "parameters": [{"name": "key", "type": "String", "description": "属性标识"}],
+      "description": "获取属性值"
+    },
+    {
+      "name": "set",
+      "returnType": "void",
+      "parameters": [{"name": "key", "type": "String", "description": "属性标识"}, {"name": "value", "type": "Object", "description": "属性值"}],
+      "description": "设置属性值"
+    },
+    {
+      "name": "getString",
+      "returnType": "String",
+      "parameters": [{"name": "key", "type": "String", "description": "属性标识"}],
+      "description": "获取字符串类型属性值"
+    },
+    {
+      "name": "getInt",
+      "returnType": "int",
+      "parameters": [{"name": "key", "type": "String", "description": "属性标识"}],
+      "description": "获取整数类型属性值"
+    },
+    {
+      "name": "getBigDecimal",
+      "returnType": "BigDecimal",
+      "parameters": [{"name": "key", "type": "String", "description": "属性标识"}],
+      "description": "获取BigDecimal类型属性值"
+    },
+    {
+      "name": "getBoolean",
+      "returnType": "boolean",
+      "parameters": [{"name": "key", "type": "String", "description": "属性标识"}],
+      "description": "获取布尔类型属性值"
+    },
+    {
+      "name": "getDate",
+      "returnType": "Date",
+      "parameters": [{"name": "key", "type": "String", "description": "属性标识"}],
+      "description": "获取日期类型属性值"
+    },
+    {
+      "name": "getDynamicObject",
+      "returnType": "DynamicObject",
+      "parameters": [{"name": "key", "type": "String", "description": "属性标识"}],
+      "description": "获取关联的DynamicObject对象"
+    },
+    {
+      "name": "getDynamicObjectCollection",
+      "returnType": "DynamicObjectCollection",
+      "parameters": [{"name": "key", "type": "String", "description": "属性标识"}],
+      "description": "获取分录集合（子表数据）"
+    },
+    {
+      "name": "getDataEntityType",
+      "returnType": "DynamicObjectType",
+      "parameters": [],
+      "description": "获取数据实体类型元数据"
+    },
+    {
+      "name": "getPkValue",
+      "returnType": "Object",
+      "parameters": [],
+      "description": "获取主键值"
+    }
+  ]
+}
